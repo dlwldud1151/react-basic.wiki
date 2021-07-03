@@ -30,7 +30,8 @@ import React, {useState} from 'react';  // useState 임포트 해주기
 
 function App() {
 
-  let [글제목, 글제목변경] = useState('우린 서로의 귀 뒤편에'); //[state 데이터, state 데이터 변경 함수] 리턴
+  // [state 데이터, state 데이터 변경 함수] 리턴
+  let [글제목, 글제목변경] = useState('우린 서로의 귀 뒤편에'); 
   let [글제목2, 글제목변경2] = useState('씨앗 하나를 묻고');
   let [글제목3, 글제목변경3] = useState('오랫동안 기다렸지');
 
